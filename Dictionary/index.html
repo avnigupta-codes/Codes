@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dictionary App</title>
+  <link rel="stylesheet" href="dictionary.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto+Slab:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">📖 Dictionary</div>
+    <ul class="nav-links">
+      <li><button id="themeToggle">🌙 Dark Mode</button></li>
+    </ul>
+  </nav>
+<h1 class="heading">Wordy Land 🌈</h1>
+<div class="picture"><img src="image/kid.png" ></div>
+
+  <div class="container">
+   <div class="photo"><img src="image/book.png" alt="book"></div>
+   <h1>Find Word Meanings</h1>
+   <p class="subtitle">Type a word and get its meaning instantly!</p>
+
+   <p id="scoreDisplay"><strong>Score:</strong> 0</p>
+
+   <div class="search-box">
+     <input type="text" id="wordInput" placeholder="Enter a word...">
+     <button onclick="getWordMeaning()">Search</button>
+   </div>
+   <div id="result" class="result-box"></div>
+</div>
+<p class="description">A fun vocabulary-building app where kids earn points with every new word they search. Discover meanings, pronunciations, and word usage while competing to boost your score. Learning turns into a game—making vocabulary growth exciting and engaging!</p>
+  <footer>
+    <p>Made with ❤️ | Dictionary App</p>
+  </footer>
+
+  <script src="dictionary.js"></script>
+</body>
+</html>

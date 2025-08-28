@@ -1,0 +1,231 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: background 0.4s, color 0.4s;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-gradient);
+  color: var(--text-color);
+}
+
+
+:root {
+  --bg-gradient: linear-gradient(135deg, #6dd5fa, #2980b9);
+  --container-bg: #fff;
+  --text-color: #333;
+  --subtitle-color: #555;
+  --navbar-bg: #2c3e50;
+  --btn-bg: #2980b9;
+  --btn-hover: #1a5276;
+  --footer-bg: #2c3e50;
+}
+
+[data-theme="dark"] {
+  --bg-gradient: linear-gradient(135deg, #1f1c2c, #928dab);
+  --container-bg: #2c3e50;
+  --text-color: #f1f1f1;
+  --subtitle-color: #bbb;
+  --navbar-bg: #1a1a2e;
+  --btn-bg: #6c5ce7;
+  --btn-hover: #4834d4;
+  --footer-bg: #1a1a2e;
+}
+
+
+.navbar {
+  background: var(--navbar-bg);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-family: 'Roboto Slab', serif;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+}
+
+.nav-links li {
+  display: inline;
+}
+
+.nav-links button,
+.search-box button {
+  background: var(--btn-bg);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 15px;
+  transition: background 0.3s;
+}
+
+.nav-links button:hover,
+.search-box button:hover {
+  background: var(--btn-hover);
+}
+
+
+.heading {
+  font-family: 'Roboto Slab', serif;
+  font-size: 3rem;
+  color: rgb(56, 13, 227);
+  text-align: center;
+  margin: 30px 0 10px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  text-shadow: 0 2px 8px rgba(100, 119, 160, 0.831);
+  transition: transform 0.3s, color 0.3s, text-shadow 0.3s;
+}
+
+.heading:hover {
+  color: #e6073b;
+  transform: scale(1.07) rotate(-2deg);
+  text-shadow: 0 4px 16px rgba(108, 92, 231, 0.25);
+}
+
+
+.picture {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px 0 10px;
+}
+
+.picture img {
+  max-width: 500px;
+max-width: auto;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(41,128,185,0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.picture img:hover {
+  transform: scale(1.07) rotate(-2deg);
+  box-shadow: 0 8px 32px rgba(41,128,185,0.22);
+}
+
+
+.container {
+  flex: 1;
+  text-align: center;
+  margin: 50px auto;
+  background: var(--container-bg);
+  padding: 40px;
+  width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.photo img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: 'Roboto Slab', serif;
+  color: var(--btn-bg);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: var(--subtitle-color);
+  margin-bottom: 20px;
+}
+
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 70%;
+  padding: 12px;
+  border: 2px solid var(--btn-bg);
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-box button {
+  border-radius: 0 8px 8px 0;
+  font-size: 16px;
+  padding: 12px 20px;
+}
+
+
+.result-box {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.result-box h2 {
+  font-family: 'Roboto Slab', serif;
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.result-box p {
+  margin: 6px 0;
+  color: var(--text-color);
+}
+
+#scoreDisplay {
+  font-size: 18px;
+  color: var(--btn-bg);
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+
+.description {
+  background: rgba(41, 128, 185, 0.08);
+  color: var(--subtitle-color);
+  padding: 18px 22px;
+  border-radius: 10px;
+  margin: 18px 0;
+  font-size: 17px;
+  line-height: 1.7;
+  box-shadow: 0 2px 8px rgba(41,128,185,0.07);
+  transition: background 0.4s, color 0.4s;
+}
+
+[data-theme="dark"] .description {
+  background: rgba(44, 62, 80, 0.25);
+  color: var(--text-color);
+}
+
+
+footer {
+  background: var(--footer-bg);
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  margin-top: auto;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
